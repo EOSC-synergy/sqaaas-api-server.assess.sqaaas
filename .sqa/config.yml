@@ -15,64 +15,64 @@ sqa_criteria:
     repos:
       github.com/EOSC-synergy/sqaaas-api-server git:
         commands:
-        - /usr/bin/env sh .sqa/script.tangerine_silly_termite.sh
-        container: qc.acc_cardamom_jubilant_gazelle
+        - /usr/bin/env sh .sqa/script.coffee_quirky_termite.sh
+        container: qc.acc_champagne_smart_roadrunner
   QC.Doc:
     repos:
       github.com/EOSC-synergy/sqaaas-api-server find_doc_files.py:
         commands:
-        - /usr/bin/env sh .sqa/script.mint_smart_boa.sh
-        container: qc.doc_mint_kind_heron
+        - /usr/bin/env sh .sqa/script.red_thoughtful_puffin.sh
+        container: qc.doc_fern_warm_termite
       github.com/EOSC-synergy/sqaaas-api-server git:
         commands:
-        - /usr/bin/env sh .sqa/script.cardamom_brave_tarantula.sh
-        container: qc.doc_dawn_tenacious_mandrill
+        - /usr/bin/env sh .sqa/script.forest_optimistic_coyote.sh
+        container: qc.doc_arctic_shrewd_cobra
       github.com/EOSC-synergy/sqaaas-api-server markdownlint:
         commands:
-        - /usr/bin/env sh .sqa/script.cardamom_tough_platypus.sh
-        container: qc.doc_eggplant_serene_finch
+        - /usr/bin/env sh .sqa/script.reef_clever_iguana.sh
+        container: qc.doc_arctic_exuberant_flounder
   QC.Lic:
     repos:
       github.com/EOSC-synergy/sqaaas-api-server licensee:
         commands:
-        - /usr/bin/env sh .sqa/script.storm_forgiving_bison.sh
-        container: qc.lic_raspberry_mischievous_lionfish
+        - /usr/bin/env sh .sqa/script.papaya_apprehensive_porpoise.sh
+        container: qc.lic_scarlet_stubborn_frog
   QC.Met:
     repos:
       github.com/EOSC-synergy/sqaaas-api-server cff-converter-python:
         commands:
-        - /usr/bin/env sh .sqa/script.maroon_blissful_lobster.sh
-        container: qc.met_cyan_nervous_osprey
+        - /usr/bin/env sh .sqa/script.scarlet_eager_grizzly.sh
+        container: qc.met_nutmeg_lively_flamingo
   QC.Sec:
     repos:
       github.com/EOSC-synergy/sqaaas-api-server bandit:
         commands:
-        - /usr/bin/env sh .sqa/script.magenta_studious_cougar.sh
-        container: qc.sec_grape_proactive_falcon
+        - /usr/bin/env sh .sqa/script.salmon_scrappy_ibex.sh
+        container: qc.sec_blush_independent_mink
   QC.Sty:
     repos:
       github.com/EOSC-synergy/sqaaas-api-server flake8:
         commands:
-        - /usr/bin/env sh .sqa/script.zinnia_wise_baboon.sh
-        container: qc.sty_sienna_passionate_camel
+        - /usr/bin/env sh .sqa/script.cinnabar_melancholy_crocodile.sh
+        container: qc.sty_aqua_motivated_hamster
       github.com/EOSC-synergy/sqaaas-api-server hadolint:
         commands:
-        - /usr/bin/env sh .sqa/script.pansy_perky_platypus.sh
-        container: qc.sty_clove_radiant_gerbil
+        - /usr/bin/env sh .sqa/script.linen_frugal_komodo.sh
+        container: qc.sty_aquamarine_radiant_badger
       github.com/EOSC-synergy/sqaaas-api-server jsonlint:
         commands:
-        - /usr/bin/env sh .sqa/script.pineapple_sociable_hummingbird.sh
-        container: qc.sty_jade_logical_wolf
+        - /usr/bin/env sh .sqa/script.saffron_affectionate_alligator.sh
+        container: qc.sty_wheat_zany_reindeer
   QC.Uni:
     repos:
       github.com/EOSC-synergy/sqaaas-api-server pytest:
         commands:
-        - /usr/bin/env sh .sqa/script.lavender_timid_gorilla.sh
-        container: qc.uni_marigold_elated_ocelot
+        - /usr/bin/env sh .sqa/script.onyx_respectful_goose.sh
+        container: qc.uni_hunter_honest_reindeer
   QC.Ver:
     repos:
       github.com/EOSC-synergy/sqaaas-api-server get_git_tags.py:
         commands:
-        - /usr/bin/env sh .sqa/script.mustard_stoic_warthog.sh
-        container: qc.ver_daffodil_impulsive_cockatoo
+        - /usr/bin/env sh .sqa/script.fuchsia_smart_hummingbird.sh
+        container: qc.ver_aquamarine_sarcastic_gorilla
 timeout: 5400
